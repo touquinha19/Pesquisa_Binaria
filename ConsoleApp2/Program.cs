@@ -4,6 +4,8 @@ namespace ConsoleApp2
 {
     internal class Program
     {
+
+        // amo meu mozao
         static void Main()
         {
             Random rand = new Random();
